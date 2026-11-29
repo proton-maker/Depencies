@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated": "2026-11-13T16:04:53.233750",
+    "generated": "2026-11-29T07:07:38.132828",
     "base_directory": "D:\\github\\Digitaldepot\\Depencies",
-    "total_files": 13,
+    "total_files": 14,
     "generator": "DGelectron Checksum Generator v1.0"
   },
   "files": {
@@ -61,16 +61,22 @@
       "size_human": "3.96 MB"
     },
     "run-checksums.bat": {
-      "sha256": "5b220b2972ff277f9919963e6a9ce04d6ff86dce60b5ae47ce046e76b2db8b0a",
-      "size": 1204,
-      "modified": "2026-04-30T18:54:40.724259",
-      "size_human": "1.18 KB"
+      "sha256": "20a951e42a2678424268e6f8b7343319c2513993a0f2ac1e1fb7657e7434d44f",
+      "size": 1517,
+      "modified": "2026-11-29T06:43:56.125427",
+      "size_human": "1.48 KB"
     },
     "Steam.cfg": {
       "sha256": "8d13a27912fc36bd1c67498835018242b938f2094dcf71fe369c74bf3d61ddd0",
       "size": 29,
       "modified": "2026-11-03T01:23:17.515478",
       "size_human": "29.00 B"
+    },
+    "TokenProvider.dll": {
+      "sha256": "686acf980993569217f5723cdcd535e1dc98b10094dda06f0a9729532f918ddc",
+      "size": 4608,
+      "modified": "2026-06-24T11:42:52",
+      "size_human": "4.50 KB"
     },
     "user32.dll": {
       "sha256": "1e707b6edec3d4e065f68c94fbf4863661d8e6424d2a4020fd400dc50cadc262",
