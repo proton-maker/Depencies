@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated": "2026-11-29T20:49:34.469086",
+    "generated": "2026-12-05T07:22:15.249532",
     "base_directory": "D:\\github\\Digitaldepot\\Depencies",
     "total_files": 15,
     "generator": "DGelectron Checksum Generator v1.0"
@@ -43,10 +43,10 @@
       "size_human": "21.66 KB"
     },
     "OpenSteamTool.dll": {
-      "sha256": "705b31dc1c0335f5519bcb938ed589ba6909f3aab6b7b89495c1569a951210d5",
-      "size": 1742848,
-      "modified": "2026-11-29T20:46:45.509722",
-      "size_human": "1.66 MB"
+      "sha256": "ba1175f6750b15ae4e2f62234910fa004cc07a0a82a0dd71f95a35af460357d4",
+      "size": 1870848,
+      "modified": "2026-12-04T22:42:35.835814",
+      "size_human": "1.78 MB"
     },
     "python311.dll": {
       "sha256": "b83ab382c62501be6e8558f645f5335a271ba018db6ee6ee1edca6464ef3a03e",
